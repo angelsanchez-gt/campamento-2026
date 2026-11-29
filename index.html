@@ -1,332 +1,129 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Recurso digital del curso de Contabilidad Administrativa">
-  <title>Contabilidad Administrativa | UMG</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js"></script>
-  
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Campamento – Información</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
-  <!-- ENCABEZADO -->
-  <header class="encabezado">
-    <img src="imagenes/UMG.png" alt="Logo del proyecto" class="logo-header">
-    <div class="encabezado-texto">
-      <h1>Contabilidad Administrativa</h1>
-      <p>Recurso digital para la toma de decisiones gerenciales</p>
-    </div>
-  </header>
+<nav aria-label="Secciones">
+  <a href="#sobre">Sobre el campamento</a><a href="#galeria">Fotos</a><a href="#videos">Videos</a><a href="#llevar">Qué llevar</a><a href="#faq">Preguntas</a>
+  <a class="go" href="#inscripcion">Inscribirme</a>
+</nav>
 
-  <!-- NAVEGACIÓN -->
-  <nav class="menu" id="menu">
-    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰ Menú</button>
-    <ul id="menuLista">
-      <li><a href="#inicio">Inicio</a></li>
-      <li><a href="#teoria">Contabilidad Administrativa</a></li>
-      <li><a href="#herramientas">Herramientas</a></li>
-      <li><a href="#ejercicios">Ejercicios</a></li>
-      <li><a href="#conclusion">Conclusión</a></li>
-      <li><a href="#anexos">Anexos</a></li>
-      <li><a href="#estudiante">Estudiante</a></li>
+<header class="hero">
+  <div class="wrap">
+    <h1> CAMPAMENTO "INFLUENCERS"</h1>
+    <p>Tres días al aire libre para aprender de la palabra de Dios, jugar y hacer amigos.
+      conoce mas de nuestro campamento!!!
+    </p>
+    <ul class="facts">
+      <li>Fechas: 17 – 20 de Diciembre</li><li>Lugar: Monte Hebron</li><li>Costo: Q200</li>
     </ul>
-  </nav>
-
-  <main>
-
-    <!-- INICIO -->
-    <section id="inicio" class="seccion">
-      <h2>Inicio</h2>
-      <p>
-        Bienvenido(a) a este recurso digital del curso de <strong>Contabilidad Administrativa</strong>.
-        Aquí encontrarás los fundamentos teóricos de la materia, la diferencia entre la contabilidad
-        financiera y la de costos, y las principales herramientas prácticas de gestión que apoyan
-        las decisiones de la gerencia.
-      </p>
-    </section>
-
-    <!-- 2. CONTABILIDAD ADMINISTRATIVA -->
-    <section id="teoria" class="seccion">
-      <h2>2. Contabilidad Administrativa (Aspectos Teóricos)</h2>
-
-      <h3 id="introduccion">Introducción</h3>
-      <p>
-        La Contabilidad Administrativa (o de gestión) es el proceso de identificar, medir, analizar y
-        comunicar información financiera y no financiera que los gerentes utilizan para planear,
-        controlar y tomar decisiones dentro de la organización.
-      </p>
-
-      <h3 id="objetivos">Objetivos</h3>
-      <ul>
-        <li>Proporcionar información oportuna para la planeación y el control de las operaciones.</li>
-        <li>Apoyar la toma de decisiones gerenciales (precios, producción, inversión, financiamiento).</li>
-        <li>Evaluar el desempeño de áreas, productos y responsables.</li>
-        <li>Optimizar el uso de los recursos de la empresa.</li>
-      </ul>
-
-      <h3>Contabilidad Financiera vs. Contabilidad de Costos vs. Contabilidad Administrativa</h3>
-      <div class="tabla-contenedor">
-        <table>
-          <thead>
-            <tr>
-              <th>Aspecto</th>
-              <th>Contabilidad Financiera</th>
-              <th>Contabilidad de Costos</th>
-              <th>Contabilidad Administrativa</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Usuarios</td>
-              <td>Externos (accionistas, bancos, SAT, acreedores)</td>
-              <td>Internos (producción y gerencia)</td>
-              <td>Internos (gerentes y directivos)</td>
-            </tr>
-            <tr>
-              <td>Objetivo</td>
-              <td>Informar la situación y resultados de la empresa</td>
-              <td>Determinar y controlar el costo de producir bienes o servicios</td>
-              <td>Apoyar la planeación, el control y la toma de decisiones</td>
-            </tr>
-            <tr>
-              <td>Normas</td>
-              <td>Obligatoria, según NIIF y leyes vigentes</td>
-              <td>Flexible, según las necesidades de la empresa</td>
-              <td>Flexible, sin normas obligatorias</td>
-            </tr>
-            <tr>
-              <td>Enfoque de tiempo</td>
-              <td>Pasado (hechos históricos)</td>
-              <td>Pasado y presente</td>
-              <td>Presente y futuro (proyecciones)</td>
-            </tr>
-            <tr>
-              <td>Informes</td>
-              <td>Estados financieros periódicos</td>
-              <td>Hojas de costos, costos unitarios</td>
-              <td>Presupuestos, análisis y reportes a la medida</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h3>Conceptos clave</h3>
-      <ul>
-        <li><strong>Costo:</strong> recurso sacrificado para obtener un bien o servicio.</li>
-        <li><strong>Costos fijos y variables:</strong> los fijos no cambian con el volumen; los variables sí.</li>
-        <li><strong>Presupuesto:</strong> plan financiero cuantificado para un período.</li>
-        <li><strong>Costo de oportunidad:</strong> beneficio al que se renuncia al elegir una alternativa.</li>
-        <li><strong>Costos relevantes:</strong> los que cambian entre alternativas y afectan la decisión.</li>
-      </ul>
-
-      <h3>Importancia de la información contable en las decisiones gerenciales</h3>
-      <p>
-        Una decisión bien fundamentada reduce la incertidumbre y el riesgo. La información contable permite
-        conocer qué productos son rentables, cuánto cuesta operar, si hay liquidez suficiente y qué inversiones
-        conviene realizar, de modo que la gerencia actúe con datos y no por intuición.
-      </p>
-    </section>
-
-    <!-- 3. HERRAMIENTAS DE GESTIÓN PRÁCTICA -->
-    <section id="herramientas" class="seccion">
-      <h2>3. Herramientas de Gestión Práctica</h2>
-      <p>Haz clic en cada herramienta para ver su explicación.</p>
-
-      <div class="acordeon">
-
-        <details class="herramienta" open>
-          <summary>Rentabilidad</summary>
-          <p>Mide la capacidad de la empresa para generar utilidades en relación con sus ventas, activos o capital.</p>
-          <ul>
-            <li><strong>Margen neto</strong> = Utilidad neta ÷ Ventas</li>
-            <li><strong>ROA</strong> (rendimiento sobre activos) = Utilidad neta ÷ Activos totales</li>
-            <li><strong>ROE</strong> (rendimiento sobre patrimonio) = Utilidad neta ÷ Patrimonio</li>
-          </ul>
-        </details>
-
-        <details class="herramienta">
-          <summary>Eficiencia</summary>
-          <p>Evalúa qué tan bien se aprovechan los recursos de la empresa.</p>
-          <ul>
-            <li><strong>Rotación de inventarios</strong> = Costo de ventas ÷ Inventario promedio</li>
-            <li><strong>Rotación de cuentas por cobrar</strong> = Ventas a crédito ÷ Cuentas por cobrar promedio</li>
-            <li><strong>Rotación de activos</strong> = Ventas ÷ Activos totales</li>
-          </ul>
-        </details>
-
-        <details class="herramienta">
-          <summary>Análisis de Flujo de Efectivo</summary>
-          <p>
-            Muestra las entradas y salidas de dinero en un período, clasificadas en actividades de
-            <strong>operación</strong>, <strong>inversión</strong> y <strong>financiamiento</strong>.
-            Permite saber si la empresa podrá pagar sus obligaciones y financiar su crecimiento.
-          </p>
-          <p><em>Flujo neto = Entradas de efectivo − Salidas de efectivo</em></p>
-        </details>
-
-        <details class="herramienta">
-          <summary>Decisiones de Comprar o Producir</summary>
-          <p>
-            Compara el costo de fabricar un componente internamente contra el precio de comprarlo a un proveedor.
-            Solo se consideran los <strong>costos relevantes</strong> (los que cambian según la alternativa).
-          </p>
-          <ul>
-            <li>Si el costo relevante de producir &lt; precio de compra → conviene <strong>producir</strong>.</li>
-            <li>Si el precio de compra &lt; costo relevante de producir → conviene <strong>comprar</strong>.</li>
-            <li>Se debe valorar también el costo de oportunidad, la calidad y la capacidad instalada.</li>
-          </ul>
-        </details>
-
-        <details class="herramienta">
-          <summary>Análisis Patrimonial</summary>
-          <p>
-            Estudia la estructura del balance general: qué tiene la empresa (activos), qué debe (pasivos)
-            y cuánto pertenece a los dueños (patrimonio).
-          </p>
-          <ul>
-            <li><strong>Ecuación contable:</strong> Activo = Pasivo + Patrimonio</li>
-            <li><strong>Razón de endeudamiento</strong> = Pasivo total ÷ Activo total</li>
-            <li><strong>Razón circulante</strong> = Activo circulante ÷ Pasivo circulante</li>
-          </ul>
-        </details>
-
-        <details class="herramienta">
-          <summary>Valor Actual Neto (VAN)</summary>
-          <p>
-            Método de proyección financiera que trae a valor presente los flujos futuros de un proyecto
-            y les resta la inversión inicial.
-          </p>
-          <p class="formula">VAN = −I₀ + Σ [ Fₜ ÷ (1 + r)ᵗ ]</p>
-          <ul>
-            <li><strong>VAN &gt; 0:</strong> el proyecto genera valor, se acepta.</li>
-            <li><strong>VAN = 0:</strong> es indiferente.</li>
-            <li><strong>VAN &lt; 0:</strong> destruye valor, se rechaza.</li>
-          </ul>
-        </details>
-
-        <details class="herramienta">
-          <summary>Tasa Interna de Retorno (TIR)</summary>
-          <p>
-            Es la tasa de descuento que hace que el VAN de un proyecto sea igual a cero.
-            Representa el rendimiento propio de la inversión.
-          </p>
-          <ul>
-            <li><strong>TIR &gt; tasa requerida:</strong> el proyecto es aceptable.</li>
-            <li><strong>TIR &lt; tasa requerida:</strong> el proyecto se rechaza.</li>
-          </ul>
-        </details>
-
-      </div>
-
-      <!-- Calculadora VAN / TIR -->
-      <div class="calculadora" id="calculadora">
-        <h3>Calculadora de VAN y TIR</h3>
-        <form id="formVan" onsubmit="return false;">
-          <label for="inversion">Inversión inicial (Q)</label>
-          <input type="number" id="inversion" placeholder="Ej. 100000" min="0" step="any">
-
-          <label for="tasa">Tasa de descuento (%)</label>
-          <input type="number" id="tasa" placeholder="Ej. 10" step="any">
-
-          <label for="flujos">Flujos de efectivo por año (separados por coma)</label>
-          <input type="text" id="flujos" placeholder="Ej. 30000, 40000, 50000, 60000">
-
-          <button type="button" id="btnCalcular">Calcular</button>
-        </form>
-        <div id="resultado" class="resultado" aria-live="polite"></div>
-      </div>
-    </section>
-
-    <!-- EJERCICIOS -->
-    <section id="ejercicios" class="seccion">
-      <h2>Ejercicios</h2>
-
-      <div class="ejercicio">
-        <h3>Ejercicio 1: Comprar o producir</h3>
-        <p>
-          Una empresa produce una pieza con un costo variable de Q12 por unidad y costos fijos evitables de
-          Q20,000 al año. Un proveedor ofrece la pieza a Q15. Si necesita 10,000 unidades al año,
-          ¿conviene comprar o producir?
-        </p>
-        <button class="btn-solucion" data-target="sol1">Ver solución</button>
-        <div class="solucion" id="sol1" hidden>
-          <p>
-            Producir: (12 × 10,000) + 20,000 = <strong>Q140,000</strong><br>
-            Comprar: 15 × 10,000 = <strong>Q150,000</strong><br>
-            Conviene <strong>producir</strong>, con un ahorro de Q10,000.
-          </p>
-        </div>
-      </div>
-
-      <div class="ejercicio">
-        <h3>Ejercicio 2: VAN</h3>
-        <p>
-          Un proyecto requiere una inversión de Q50,000 y genera flujos de Q20,000 al final de cada uno de
-          los próximos 3 años. Con una tasa de descuento del 10 %, ¿es aceptable el proyecto?
-        </p>
-        <button class="btn-solucion" data-target="sol2">Ver solución</button>
-        <div class="solucion" id="sol2" hidden>
-          <p>
-            VP de los flujos = 20,000 × 2.4869 ≈ Q49,738<br>
-            VAN = 49,738 − 50,000 ≈ <strong>−Q262</strong><br>
-            Como el VAN es ligeramente negativo, el proyecto <strong>no es aceptable</strong> con esa tasa.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONCLUSIÓN -->
-    <section id="conclusion" class="seccion">
-      <h2>Conclusión</h2>
-      <p>
-        La Contabilidad Administrativa es una herramienta esencial para dirigir una organización. A diferencia
-        de la contabilidad financiera, orientada a usuarios externos, y de la de costos, centrada en medir lo que
-        cuesta producir, la contabilidad administrativa mira hacia el futuro y ofrece información útil para decidir.
-        Herramientas como los indicadores de rentabilidad y eficiencia, el flujo de efectivo, el análisis
-        patrimonial, la decisión de comprar o producir y los criterios VAN y TIR permiten a los gerentes
-        elegir las mejores alternativas y usar de forma responsable los recursos de la empresa.
-      </p>
-    </section>
-
-    <!-- ANEXOS -->
-    <section id="anexos" class="seccion">
-      <div class="card">
-  <h2>Anexos</h2>
-  <div class="galeria">
-    <img src="imagenes/F1.jpeg" alt="Anexo 1">
-    <img src="imagenes/F2.jpeg" alt="Anexo 2">
-    <img src="imagenes/F5.jpeg" alt="Anexo 3">
-    <img src="imagenes/F4.jpeg" alt="Anexo 4">
-    <img src="imagenes/F6.jpeg" alt="Anexo 5">
+    <a class="btn" href="#inscripcion">Quiero inscribirme!!</a>
+    <svg class="hills" viewBox="0 0 960 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 150V92C90 40 170 40 260 82S420 120 520 70 700 10 800 55 920 90 960 70V150Z" fill="#2E6F8E"/><path d="M0 150V115C120 70 220 80 330 112S560 135 660 98 850 60 960 105V150Z" fill="#EEF3EF" class="hill2"/></svg>
   </div>
-  
-</div>
-      
-    </section>
+</header>
 
-    <!-- DATOS DEL ESTUDIANTE -->
-    <section id="estudiante" class="seccion">
-      <h2>Datos del Estudiante</h2>
-      <ul class="datos">
-        <li><strong>Nombre:</strong>"Angel Rolando Sanchez Juarez"</li>
-        <li><strong>Carnet:</strong> "0903-26-9179"</li>
-        <li><strong>Carrera:</strong> "Ingenieria en Sistemas" </li>
-        <li><strong>Curso:</strong> Contabilidad Administrativa</li>
-        <li><strong>Catedrático(a):</strong> "Lic. M.A. Leonel Alfredo Posadas Alonzo" </li>
-        <li><strong>Universidad:</strong> Universidad Mariano Gálvez de Guatemala (UMG)</li>
-      </ul>
-    </section>
+<section id="sobre"><div class="wrap">
+  <h2>Sobre el campamento</h2>
+  <p class="lead">Aqui tienes mas informacion acerca de nuestro campamento</p>
+  <div class="grid">
+    <div class="card"><h3>Actividades</h3><p>En nuestro campamento juvenil disfrutaremos de diferentes actividades preparadas especialmente para vivir una experiencia inolvidable. 
+      Tendremos conferencias, donde aprenderemos sobre temas que nos ayudarán a crecer espiritualmente, fortalecer nuestra fe y descubrir el propósito de Dios para nuestras vidas; 
+      fogatas, donde compartiremos momentos especiales entre amigos, dinámicas, reflexiones, testimonios y mucha diversión; 
+      rallys, llenos de retos, desafíos y actividades que pondrán a prueba nuestras habilidades, creatividad y entusiasmo; 
+      juegos de equipo, que nos permitirán fortalecer el compañerismo, la unidad, el respeto y la amistad; 
+      talleres, en los que podremos aprender cosas nuevas, desarrollar nuestros talentos y participar de manera creativa; y, por supuesto, 
+      tiempos de adoración, en los que juntos podremos alabar a Dios, orar, escuchar su Palabra y acercarnos más a su presencia. 
+      Todo esto con el propósito de disfrutar, aprender, compartir y vivir una experiencia que marque nuestras vidas.</p></div>
+   
+  </div>
+</div></section>
 
-  </main>
 
-  <!-- PIE DE PÁGINA -->
-  <footer class="pie">
-    <p>&copy; 2026 Contabilidad Administrativa | Universidad Mariano Gálvez de Guatemala</p>
-    <button id="btnSubir" class="btn-subir" aria-label="Volver arriba">↑</button>
-  </footer>
 
-  <script src="script.js"></script>
+<section id="galeria"><div class="wrap">
+  <h2>Fotos</h2>
+  <p class="lead">Toca una foto para verla en grande.</p>
+  <!-- Para poner tu foto: cambia cada botón por  <button class="ph"><img src="TU-FOTO.jpg" alt="descripción"><span>Texto</span></button>  -->
+  <div class="gallery" id="gal">
+    <button class="ph"><img src="fotos/foto1.jpg" alt="descripción"><span>Juegos</span></button>
+    <button class="ph"><img src="fotos/foto2.jpg" alt="descripción"><span>Conferencias</span></button>
+    <button class="ph"><img src="fotos/foto3.jpg" alt="descripción"><span>Conferencias</span></button>
+    <button class="ph"><img src="fotos/foto4.jpg" alt="descripción"><span>Cancha</span></button>
+    <button class="ph"><img src="fotos/foto5.jpg" alt="descripción"><span>Actividades</span></button>
+    <button class="ph"><img src="fotos/foto6.jpg" alt="descripción"><span>Talleres</span></button>
+    <button class="ph"><img src="fotos/foto7.jpg" alt="descripción"><span>Tiempo de Adoracion</span></button>
+    <button class="ph"><img src="fotos/foto8.jpg" alt="descripción"><span>Dramas</span></button>
+    <button class="ph"><img src="fotos/foto9.jpg" alt="descripción"><span>Juegos de agua</span></button>
+    <button class="ph"><img src="fotos/foto10.jpg" alt="descripción"><span>Competencias</span></button>
+    <button class="ph"><img src="fotos/foto11.jpg" alt="descripción"><span>Rallys</span></button>
+    <button class="ph"><img src="fotos/foto12.jpg" alt="descripción"><span>Equipos</span></button>
+    <button class="ph"><img src="fotos/foto13.jpg" alt="descripción"><span>Cena de Gala</span></button>
+    <button class="ph"><img src="fotos/foto14.jpg" alt="descripción"><span>Premiación de equipo</span></button>
+    <button class="ph"><img src="fotos/foto15.jpg" alt="descripción"><span>Comedor</span></button>
+  </div>
+</div></section>
+
+<section id="videos" style="background:var(--surf)"><div class="wrap">
+  <h2>Videos</h2>
+  <p class="lead">Un vistazo a cómo se vive el campamento.</p>
+  <!-- Para poner tu video: cambia el contenido de cada .vid por  <video controls poster="PORTADA.jpg" src="TU-VIDEO.mp4"></video>  -->
+  <div class="videos">
+    <div class="vid"><p>Video 1<br>...</p></div>
+    <div class="vid"><p>Video 2<br>...</p></div>
+  </div>
+</div></section>
+
+<section id="llevar"><div class="wrap">
+  <h2>Qué llevar</h2>
+  <p class="lead">Marca lo que ya empacaste.</p>
+  <div class="bar" role="progressbar" aria-label="Avance de equipaje" aria-valuemin="0" aria-valuemax="100"><i id="prog"></i></div>
+  <div class="bring">
+    <div class="card"><h3>Ropa</h3>
+      <label><input type="checkbox"><span>Pantalones</span></label>
+      <label><input type="checkbox"><span>Camisas y playeras</span></label>
+      <label><input type="checkbox"><span>Ropa formal para la cena de Gala</span></label>
+      <label><input type="checkbox"><span>Zapatos Formales</span></label>
+      <label><input type="checkbox"><span>Shorts</span></label>
+      <label><input type="checkbox"><span>Tenis para manchar</span></label>
+    </div>
+    <div class="card"><h3>Higiene y salud</h3>
+      <label><input type="checkbox"><span>Cepillo y pasta de dientes</span></label>
+      <label><input type="checkbox"><span>Jabon y Shampoo</span></label>
+      <label><input type="checkbox"><span>Toalla</span></label></div>
+    <div class="card"><h3>Otros</h3>
+      <label><input type="checkbox"><span>Sabanas</span></label>
+      <label><input type="checkbox"><span>Suerter</span></label>
+      <label><input type="checkbox"><span>Biblia y cuaderno de notas</span></label></div>
+  </div>
+</div></section>
+
+<section id="faq" style="background:var(--surf)"><div class="wrap">
+  <h2>Preguntas frecuentes</h2>
+  <p class="lead">&nbsp;</p>
+  <details><summary>¿Cómo llegamos al campamento?</summary><p>El punto de reunin¿on sera en la Iglesia CentroAmericana Galilea </p></details>
+  <details><summary>¿A que hora comenzamos a llegar?</summary><p>Desde la 1:00 P.M. Y pueden llegar a inscribirse aun ahi.</p></details>
+  <details><summary>¿Pueden llevar celular?</summary><p>si pero no nos hacemos responsables de cosas de valor</p></details>
+  <details><summary>¿Donde dormimos?</summary><p>Se forman grupos y cada grupo tiene una cabaña designada</p></details>
+  <details><summary>¿Cómo se paga?</summary><p>puedes depositar un anticipo o pagar completo al numero de cuenta que aparece aqui abajo y mandar por WhatsApp la boleta de pago al numero que aparece ahi abajo</p></details>
+</div></section>
+
+<section id="inscripcion" class="cta"><div class="wrap">
+  <h2>¡Incribete Ahora!</h2>
+  <p>Los cupos son limitados. La inscripción cierra el 17 de Diciembre.</p>
+  <a class="btn" id="reg" href="https://docs.google.com/forms/d/e/1FAIpQLSetcdVIrU1df5nH16useWZAKJraNYp4fsKyC20c952u6EaNQA/viewform?usp=dialog" target="_blank" 
+   rel="noopener noreferrer">Inscribirme ahora</a>
+</div></section>
+
+<footer>Club Biblico Galilea INFLUENCERS &copy; KMPA 2026</footer>
+
+<div class="lb" id="lb" role="dialog" aria-label="Foto ampliada"><button aria-label="Cerrar">×</button><div class="box" id="lbbox"></div></div>
+
+<script src="script.js"></script>
 </body>
 </html>
