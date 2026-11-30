@@ -61,3 +61,14 @@ details p{margin:0 0 16px;color:var(--mute)}
 .lb button{position:absolute;top:calc(env(safe-area-inset-top,0px) + 14px);right:16px;font-size:28px;background:none;color:#fff;border:0;cursor:pointer}
 footer{padding:28px 20px;text-align:center;color:var(--mute);font-size:15px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.pay{margin-top:28px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.pay{margin-top:28px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.btn-alt:hover{background:var(--sun);color:#1b1b1b}
+.pay-info{width:100%;max-width:460px;margin:20px auto 0;text-align:left;background:rgba(255,255,255,.08);border:1px solid #4c7058;border-radius:14px;padding:22px}
+.pay-info{width:100%;max-width:460px;margin:20px auto 0;text-align:left;background:rgba(255,255,255,.08);border:1px solid #4c7058;border-radius:14px;padding:22px}
+.pay-info h3{font-size:22px;margin-bottom:6px}
+.cta .pay-note{margin:0 0 16px;font-size:15px}
+.pay-info dl{margin:0 0 20px}
+.pay-info dt{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:#a9c4b2;margin-top:12px}
+.pay-info dd{margin:2px 0 0;font-weight:600;font-size:18px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.copy{font:600 13px Figtree,sans-serif;background:var(--sun);color:#1b1b1b;border:0;border-radius:99px;padding:4px 12px;cursor:pointer}
