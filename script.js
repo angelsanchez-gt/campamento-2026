@@ -24,3 +24,13 @@ addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')})
 const links=[...document.querySelectorAll('nav a:not(.go)')];
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.classList.toggle('on',l.hash==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
 document.querySelectorAll('section').forEach(s=>io.observe(s));
+const payBtn=document.getElementById('payBtn'),payInfo=document.getElementById('payInfo');
+payBtn.addEventListener('click',()=>{
+  const open=payInfo.hidden;payInfo.hidden=!open;payBtn.setAttribute('aria-expanded',open);
+  payBtn.textContent=open?'Ocultar datos de pago':'Pagar inscripción o anticipo';
+});
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{
+  const txt=document.getElementById(b.dataset.copy).textContent.trim();
+  const ok=()=>{b.textContent='¡Copiado!';setTimeout(()=>b.textContent='Copiar',1500)};
+  if(navigator.clipboard)navigator.clipboard.writeText(txt).then(ok).catch(()=>{});else ok();
+}));
