@@ -75,7 +75,7 @@
   <!-- Para poner tu video: cambia el contenido de cada .vid por  <video controls poster="PORTADA.jpg" src="TU-VIDEO.mp4"></video>  -->
   <div class="videos">
     <div class="vid"><video controls poster="fotos/portada.png" src="fotos/video1.mp4"></video><p>Video 1<br>...</p></div>
-    <div class="vid"><p>Video 2<br>...</p></div>
+    <div class="vid"><video controls poster="fotos/portada2.jpeg" src="fotos/video2.mp4"><p>Video 2<br>...</p></div>
   </div>
 </div></section>
 
@@ -119,6 +119,33 @@
   <p>Los cupos son limitados. La inscripción cierra el 17 de Diciembre.</p>
   <a class="btn" id="reg" href="https://docs.google.com/forms/d/e/1FAIpQLSetcdVIrU1df5nH16useWZAKJraNYp4fsKyC20c952u6EaNQA/viewform?usp=dialog" target="_blank" 
    rel="noopener noreferrer">Inscribirme ahora</a>
+
+  <div class="pay">
+    <button type="button" class="btn btn-alt" id="payBtn" aria-expanded="false" aria-controls="payInfo">Pagar inscripción o anticipo</button>
+    <div class="pay-info" id="payInfo" hidden>
+      <h3>Datos para tu pago</h3>
+      <p class="pay-note">Puedes pagar el total (Q200) o dejar un anticipo. Después envía la boleta por WhatsApp.</p>
+
+      <dl>
+        <dt>Banco</dt>
+        <dd>BANRURAL</dd>
+
+        <dt>Tipo de cuenta</dt>
+        <dd>Monetaria</dd>
+
+        <dt>Número de cuenta</dt>
+        <dd><span id="cuenta">3231 0329 33</span> <button type="button" class="copy" data-copy="cuenta">Copiar</button></dd>
+
+        <dt>A nombre de</dt>
+        <dd>CINDY DANIELA BARRIOS ARDIANO</dd>
+
+        <dt>WhatsApp para enviar la boleta</dt>
+        <dd><span id="wa">3324 8284</span> <button type="button" class="copy" data-copy="wa">Copiar</button></dd>
+      </dl>
+
+      <a class="btn" id="waLink" href="https://wa.me/50233248284?text=Hola%2Csoy%20...%20y%20les%20env%C3%ADo%20mi%20boleta%20de%20pago%20del%20campamento." target="_blank" rel="noopener noreferrer">Enviar boleta por WhatsApp</a>
+    </div>
+  </div>
 </div></section>
 
 <footer>Club Biblico Galilea INFLUENCERS &copy; KMPA 2026</footer>
